@@ -38,7 +38,7 @@ $ cat /home/hfanzaou/about.txt
 ```
 ╔══════════════════════════════════════════════════════╗
 ║  ALIAS   : hfanzaou                                 ║
-║  SCHOOL  : 1337 (42 Network) — since July 2018      ║
+║  SCHOOL  : 1337 (42 Network) — since 2021      ║
 ║  FOCUS   : Backend · Cybersecurity · DevOps · AI    ║
 ║  STATUS  : [████████████████████] ALWAYS BUILDING   ║
 ╚══════════════════════════════════════════════════════╝
